@@ -1184,12 +1184,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "lazy_static"
-version = "1.4.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e2abad23fbc42b3700f2f279844dc832adb2b2eb069b2df918f455c4e18cc646"
-
-[[package]]
 name = "libc"
 version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1329,13 +1323,11 @@ dependencies = [
 
 [[package]]
 name = "parse_link_header"
-version = "0.4.1"
+version = "0.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4eb9c7a76731a2792f9b97fb34c1e774fff008badcd449d61fcdacb7a912392b"
+checksum = "b27b7f59a62e6bdd9fe4c1c6929aad632d78a06884ec2fccb218991088d73400"
 dependencies = [
  "http",
- "lazy_static",
- "regex",
 ]
 
 [[package]]
